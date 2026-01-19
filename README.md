@@ -9,7 +9,7 @@ O projeto aborda desde a aquisição segura dos dados até o treinamento, avalia
 
 ## ⚙️ Tecnologias Utilizadas
 
-- Python 3.x
+- Python
 - TensorFlow / Keras
 - NumPy
 - Matplotlib
